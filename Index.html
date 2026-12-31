@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Roshith ❤️ Amruthaa | Our First Anniversary</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --gold: #e8c477;
+  --lightgold: #ffe5a6;
+  --dark: #080910;
+  --card: #15141d;
+  --white: #fff5e4;
+  --muted: #c9bfad;
+}
+
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--dark);
+  color: var(--white);
+  font-family: 'Poppins', sans-serif;
+  overflow-x: hidden;
+}
+
+body.locked {
+  overflow: hidden;
+}
+
+h1,h2,h3 {
+  font-family: 'Cinzel', serif;
+  color: var(--gold);
+}
+
+.script {
+  font-family: 'Great Vibes', cursive;
+  color: var(--lightgold);
+  font-weight: normal;
+}
+
+p {
+  line-height: 1.9;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+button:focus-visible, a:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 4px;
+}
+
+.gold-button {
+  border: 1px solid var(--gold);
+  background: linear-gradient(135deg,#e8c477,#b48a43);
+  color: #18110a;
+  border-radius: 30px;
+  padding: 13px 27px;
+  font-weight: 600;
+  transition: .3s;
+}
+
+.gold-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 24px #e8c47766;
+}
+
+#stars {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+  background:
+    radial-gradient(ellipse at 50% 0%,#29213c 0%,transparent 55%),
+    #080910;
+}
+
+.star {
+  position: absolute;
+  background: var(--gold);
+  border-radius: 50%;
+  animation: twinkle 4s infinite alternate;
+}
+
+@keyframes twinkle {
+  from {opacity:.12; transform:scale(.6);}
+  to {opacity:.85; transform:scale(1.2);}
+}
+
+#intro {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: radial-gradient(circle,#292036,#080910 75%);
+  padding: 25px;
+}
+
+.intro-content {
+  max-width: 600px;
+}
+
+.emblem {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  font-size: clamp(35px,8vw,70px);
+}
+
+.monogram {
+  font-family: 'Cinzel',serif;
+  font-weight: 600;
+  color: var(--gold);
+  text-shadow: 0 0 25px #e8c47755;
+}
+
+.intro-content h1 {
+  font-size: clamp(35px,8vw,70px);
+  margin: 15px 0;
+}
+
+.intro-content .script {
+  font-size: clamp(30px,6vw,50px);
+}
+
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: #080910ed;
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid #e8c47733;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  padding: 13px;
+}
+
+nav a {
+  color: var(--gold);
+  text-decoration: none;
+  font-size: 12px;
+}
+
+.hero {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px 20px;
+  background:
+    linear-gradient(#08091055,#080910ee),
+    url("1000124672.jpg") center 40% / cover;
+}
+
+.hero-inner {
+  max-width: 800px;
+}
+
+.hero h1 {
+  font-size: clamp(40px,9vw,95px);
+  margin: 10px 0;
+  line-height: 1.2;
+  text-shadow: 0 3px 25px #000;
+}
+
+.hero .script {
+  font-size: clamp(34px,6vw,65px);
+}
+
+.eyebrow {
+  letter-spacing: 4px;
+  font-size: 12px;
+  color: var(--gold);
+  text-transform: uppercase;
+}
+
+section {
+  max-width: 1050px;
+  margin: auto;
+  padding: 65px 22px;
+  scroll-margin-top: 85px;
+}
+
+.section-title {
+  text-align: center;
+  font-size: clamp(27px,5vw,46px);
+  margin: 0 0 12px;
+}
+
+.subtitle {
+  text-align: center;
+  color: var(--muted);
+  margin-bottom: 35px;
+}
+
+.divider {
+  width: 150px;
+  height: 1px;
+  margin: 20px auto;
+  background: linear-gradient(90deg,transparent,var(--gold),transparent);
+}
+
+.panel {
+  background: linear-gradient(145deg,#1c1923,#101018);
+  border: 1px solid #e8c47744;
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 10px 35px #0003;
+}
+
+.countdown {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 10px;
+  max-width: 580px;
+  margin: 25px auto;
+}
+
+.time {
+  border: 1px solid #e8c47766;
+  border-radius: 14px;
+  padding: 16px 5px;
+  background: #17131bd9;
+}
+
+.time strong {
+  display: block;
+  font-size: clamp(23px,5vw,43px);
+  color: var(--gold);
+  font-variant-numeric: tabular-nums;
+}
+
+.time span {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.timeline {
+  border-left: 2px solid #e8c47788;
+  margin-left: 12px;
+  padding-left: 25px;
+}
+
+.milestone {
+  position: relative;
+  margin-bottom: 30px;
+}
+
+.milestone::before {
+  content: "";
+  position: absolute;
+  width: 13px;
+  height: 13px;
+  background: var(--gold);
+  border-radius: 50%;
+  left: -33px;
+  top: 8px;
+  box-shadow: 0 0 15px #e8c47788;
+}
+
+.date {
+  color: var(--gold);
+  font-size: 13px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.milestone h3 {
+  margin: 6px 0;
+}
+
+.album {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 20px;
+}
+
+.photo {
+  margin: 0;
+  overflow: hidden;
+  border-radius: 17px;
+  background: var(--card);
+  border: 1px solid #e8c47755;
+  cursor: pointer;
+}
+
+.photo img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  display: block;
+  transition: transform .5s;
+}
+
+.photo:hover img {
+  transform: scale(1.04);
+}
+
+.photo.featured {
+  grid-column: 1 / -1;
+}
+
+.photo.featured img {
+  height: min(65vh,600px);
+  object-position: center 55%;
+}
+
+figcaption {
+  padding: 17px;
+  text-align: center;
+}
+
+figcaption h3 {
+  margin: 5px 0;
+}
+
+figcaption p {
+  font-size: 14px;
+  color: var(--muted);
+  margin: 5px 0;
+}
+
+.placeholder {
+  min-height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle,#30253a,#14121c);
+  color: var(--gold);
+  font-size: 40px;
+}
+
+.love-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 14px;
+}
+
+.love-card {
+  text-align: center;
+  padding: 24px 14px;
+  border-radius: 16px;
+  border: 1px solid #e8c47744;
+  background: #17141e;
+}
+
+.love-card .symbol {
+  font-size: 32px;
+}
+
+.love-card h3 {
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+.love-card p {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.letter {
+  max-width: 780px;
+  margin: auto;
+  padding: clamp(24px,5vw,55px);
+  border: 1px solid var(--gold);
+  border-radius: 8px;
+  background: linear-gradient(145deg,#211b25,#110f17);
+  box-shadow: 0 0 35px #e8c47715;
+}
+
+.letter p {
+  font-size: 16px;
+}
+
+.letter .script {
+  font-size: 36px;
+}
+
+.future-grid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 16px;
+}
+
+.future-grid .panel {
+  text-align: center;
+}
+
+footer {
+  text-align: center;
+  padding: 55px 20px 90px;
+  border-top: 1px solid #e8c47744;
+}
+
+#musicBtn {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 30;
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  width: 52px;
+  height: 52px;
+  background: #17141e;
+  color: var(--gold);
+  font-size: 22px;
+}
+
+#lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  background: #000e;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 25px;
+}
+
+#lightbox img {
+  max-width: 95%;
+  max-height: 78vh;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+#closePhoto {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  background: #17141e;
+  color: var(--gold);
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  width: 42px;
+  height: 42px;
+  font-size: 24px;
+}
+
+#photoCaption {
+  color: var(--gold);
+  text-align: center;
+}
+
+@media(max-width:600px) {
+  .album {grid-template-columns: 1fr;}
+  .photo img {height: auto; max-height: 480px;}
+  .love-grid {grid-template-columns: repeat(2,1fr);}
+  .future-grid {grid-template-columns: 1fr;}
+  section {padding: 42px 15px;}
+  nav {gap: 7px 13px;}
+  .panel {padding: 18px;}
+}
+
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after {
+    animation: none !important;
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+}
+</style>
+</head>
+
+<body class="locked">
+
+<div id="stars"></div>
+
+<!-- INTRO SCREEN -->
+<div id="intro">
+  <div class="intro-content">
+    <div class="emblem">
+      <span>🐺</span>
+      <span class="monogram">R ♡ A</span>
+      <span>🦢</span>
+    </div>
+    <p class="eyebrow">A little surprise for</p>
+    <h1>My Pondatti</h1>
+    <p class="script">Amruthaa Shri</p>
+    <p>One year of love, memories and us.</p>
+    <button class="gold-button" onclick="openSurprise()">
+      Open Your Surprise ❤️
+    </button>
+  </div>
+</div>
+
+<!-- NAVIGATION -->
+<nav>
+  <a href="#home">Home</a>
+  <a href="#story">Our Story</a>
+  <a href="#album">Memories</a>
+  <a href="#love">Six Things</a>
+  <a href="#letter">Love Letter</a>
+  <a href="#future">Our Future</a>
+</nav>
+
+<!-- COVER PAGE -->
+<header class="hero" id="home">
+  <div class="hero-inner">
+    <div class="eyebrow">Our First Anniversary</div>
+    <h1>Roshith & Amruthaa</h1>
+    <div class="script">From your babyyy to my pondatti</div>
+    <div class="divider"></div>
+    <p>January 25, 2026 — January 25, 2027</p>
+    <div class="countdown">
+      <div class="time"><strong id="days">00</strong><span>Days</span></div>
+      <div class="time"><strong id="hours">00</strong><span>Hours</span></div>
+      <div class="time"><strong id="minutes">00</strong><span>Minutes</span></div>
+      <div class="time"><strong id="seconds">00</strong><span>Seconds</span></div>
+    </div>
+    <p id="countdownMessage">Counting down to our special day ❤️</p>
+    <button class="gold-button" onclick="document.getElementById('story').scrollIntoView()">
+      Explore Our Story
+    </button>
+  </div>
+</header>
+
+<!-- OUR STORY -->
+<section id="story">
+  <h2 class="section-title">Our Love Story</h2>
+  <div class="divider"></div>
+  <p class="subtitle">Every love story has a beginning. This is ours.</p>
+
+  <div class="timeline">
+
+    <article class="milestone panel">
+      <div class="date">September 2025</div>
+      <h3>Before I Knew Your Name</h3>
+      <p>
+        At my father’s birthday party, our paths crossed for the
+        very first time.
+      </p>
+      <p>
+        You were there, and I didn’t even know your name.
+        Little did I know that the girl I met that day would one day
+        become my pondatti, and that you would lovingly call me
+        your babyyy.
+      </p>
+      <p>
+        We were standing at the beginning of a story we didn't
+        even know we were about to write.
+      </p>
+    </article>
+
+    <article class="milestone panel">
+      <div class="date">January 15–17, 2026</div>
+      <h3>The Trip That Changed Everything</h3>
+      <p>
+        Three families. One trip. And a moment that changed my entire life.
+      </p>
+      <p>
+        I had no idea that somewhere between those three days,
+        I would finally find the love of my life.
+      </p>
+      <p>
+        I had promised myself that I would never fall in love again.
+        I was tired of feeling empty, tired of simply existing
+        instead of truly living.
+      </p>
+      <p>But then there was you.</p>
+      <p>
+        I remember looking at you through my camera lens,
+        sitting there on the hill. For a moment, everything
+        around me faded away.
+      </p>
+      <p>Something inside my heart awakened again.</p>
+      <p>
+        I didn't just see a beautiful girl. I felt something
+        beautiful in your soul.
+      </p>
+      <p>A feeling I thought I had lost forever.</p>
+      <p>
+        Somewhere between January 15 and 17, I fell in love with you.
+      </p>
+      <p>
+        I didn't know where our story would lead. But I knew that
+        meeting you was something extraordinary.
+      </p>
+      <p>
+        And for the first time in a long time, I felt hopeful
+        about tomorrow.
+      </p>
+      <p>I had finally found you, my pondatti. ❤️</p>
+    </article>
+
+    <article class="milestone panel">
+      <div class="date">January 25, 2026</div>
+      <h3>The Day We Became Us</h3>
+      <p>
+        The day our relationship officially began.
+        The day you became my love, my happiness and my pondatti.
+      </p>
+      <p>
+        From that day onwards, I had someone to share my dreams,
+        my fears, my laughter and my life with.
+      </p>
+      <p>
+        January 25 will always be our special day.
+      </p>
+    </article>
+
+    <article class="milestone panel">
+      <div class="date">February 4, 2026</div>
+      <h3>Our First Kiss</h3>
+      <p>
+        For the first time in my life, a girl kissed me.
+        And that girl was you, my pondatti.
+      </p>
+      <p>
+        I still remember us sitting in the last row of the car.
+        You kissed me and gently wrapped my hands around your waist.
+      </p>
+      <p>
+        In that little moment, the entire world seemed to disappear.
+        My heart was racing, my mind was blank, and all I could feel
+        was the warmth of being close to you.
+      </p>
+      <p>
+        It wasn't just my first kiss. It was a memory of love,
+        innocence, warmth, and happiness that I will carry
+        with me forever.
+      </p>
+      <p>
+        Because my first kiss wasn't just with anyone.
+        It was with the love of my life.
+      </p>
+    </article>
+
+    <article class="milestone panel">
+      <div class="date">January 25, 2027</div>
+      <h3>Our First Anniversary</h3>
+      <p>
+        One year of being together. One year of memories,
+        laughter, tears, challenges and love.
+      </p>
+      <p>
+        And this is only the beginning of our story.
+      </p>
+    </article>
+
+  </div>
+</section>
+
+<!-- PHOTO ALBUM -->
+<section id="album">
+  <h2 class="section-title">Our Memory Album</h2>
+  <div class="divider"></div>
+  <p class="subtitle">Three moments, one love story.</p>
+
+  <div class="album">
+
+    <figure class="photo featured" onclick="showPhoto(this)">
+      <img src="1000124672.jpg" alt="The hill where I fell in love">
+      <figcaption>
+        <div class="date">January 15–17, 2026</div>
+        <h3>01 — Falling in Love</h3>
+        <p>
+          I looked at you through my camera lens, sitting on that hill.
+          I didn’t know it then, but I was looking at the love of my life.
+        </p>
+      </figcaption>
+    </figure>
+
+    <figure class="photo" onclick="showPhoto(this)">
+      <img src="1000178386.jpg" alt="Our first date">
+      <figcaption>
+        <div class="date">Our First Date</div>
+        <h3>02 — Memories of Us</h3>
+        <p>
+          One of my favourite memories of us.
+          A day I will carry in my heart forever.
+        </p>
+      </figcaption>
+    </figure>
+
+    <figure class="photo" onclick="showPhoto(this)">
+      <img src="1000221100.jpg" alt="The day she came to see me">
+      <figcaption>
+        <div class="date">A Happiest Memory</div>
+        <h3>03 — You Came to See Me</h3>
+        <p>
+          I usually came to see you, but that day, you came to see me.
+          You have no idea how happy that made your babyyy.
+        </p>
+      </figcaption>
+    </figure>
+
+    <!-- Add more photos by uploading these filenames to GitHub -->
+    <figure class="photo" onclick="showPhoto(this)">
+      <img src="photo4.jpg" alt="Another beautiful memory"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="placeholder" style="display:none">❤️</div>
+      <figcaption>
+        <h3>04 — Our Beautiful Days</h3>
+        <p>Another memory with you.</p>
+      </figcaption>
+    </figure>
+
+    <figure class="photo" onclick="showPhoto(this)">
+      <img src="photo5.jpg" alt="Our happy moments"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="placeholder" style="display:none">🦢</div>
+      <figcaption>
+        <h3>05 — My Happiness</h3>
+        <p>Every moment with you is precious.</p>
+      </figcaption>
+    </figure>
+
+    <figure class="photo" onclick="showPhoto(this)">
+      <img src="photo6.jpg" alt="Our love story"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="placeholder" style="display:none">🐺</div>
+      <figcaption>
+        <h3>06 — Forever Us</h3>
+        <p>More memories to come, together.</p>
+      </figcaption>
+    </figure>
+
+  </div>
+</section>
+
+<!-- SIX THINGS -->
+<section id="love">
+  <h2 class="section-title">Six Things I Love About You</h2>
+  <div class="divider"></div>
+  <p class="subtitle">There are a million reasons, but here are six.</p>
+
+  <div class="love-grid">
+
+    <div class="love-card">
+      <div class="symbol">👀</div>
+      <h3>Your Eyes</h3>
+      <p>The beautiful eyes I could get lost in forever.</p>
+    </div>
+
+    <div class="love-card">
+      <div class="symbol">✨</div>
+      <h3>Your Soul</h3>
+      <p>The beautiful soul I fell in love with on that hill.</p>
+    </div>
+
+    <div class="love-card">
+      <div class="symbol">😊</div>
+      <h3>Your Smile</h3>
+      <p>My favourite sight in the entire world.</p>
+    </div>
+
+    <div class="love-card">
+      <div class="symbol">🎶</div>
+      <h3>Your Voice</h3>
+      <p>The sound that brings peace to my heart.</p>
+    </div>
+
+    <div class="love-card">
+      <div class="symbol">💋</div>
+      <h3>Your Lips</h3>
+      <p>The memory of our first kiss, forever special to me.</p>
+    </div>
+
+    <div class="love-card">
+      <div class="symbol">❤️</div>
+      <h3>Everything About You</h3>
+      <p>Every little thing that makes you, you.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- HOW YOU CHANGED MY LIFE -->
+<section>
+  <h2 class="section-title">How You Changed My Life</h2>
+  <div class="divider"></div>
+
+  <div class="panel">
+    <p>
+      Before you, I felt like I was simply surviving.
+      I had forgotten what it felt like to look forward to tomorrow.
+    </p>
+    <p>
+      Life felt like a flower without colour or fragrance,
+      ice cream without taste, and a body without a soul.
+    </p>
+    <p>
+      Then I met you.
+    </p>
+    <p>
+      You helped me see how beautiful the world could be.
+      You gave me hope, inspired me to grow, and made me
+      want to become a better person in every way.
+    </p>
+    <p>
+      When I felt like I had lost everything, you were there.
+      Even when I felt abandoned by the people I depended on,
+      you stayed beside me.
+    </p>
+    <p>
+      I will never forget the love and support you gave me.
+      You helped me find a reason to look forward to the next day.
+    </p>
+  </div>
+</section>
+
+<!-- LOVE LETTER -->
+<section id="letter">
+  <h2 class="section-title">A Letter to My Pondatti</h2>
+  <div class="divider"></div>
+  <p class="subtitle">From the heart of your babyyy.</p>
+
+  <article class="letter">
+    <h2 class="script">My Dearest Amruthaa,</h2>
+
+    <p>
+      Before you came into my life, I was simply surviving.
+      I had forgotten what it felt like to look forward to tomorrow.
+    </p>
+
+    <p>Then you came along.</p>
+
+    <p>
+      You stayed beside me when I felt like I had lost everything.
+      When even the people I depended on let go, you held my hand.
+      I will never forget that.
+    </p>
+
+    <p>
+      You helped me discover a beautiful side of life that I thought
+      I would never experience again. You inspired me to become
+      a better person in every way.
+    </p>
+
+    <p>
+      Thank you for everything, pondatti.
+    </p>
+
+    <p>
+      Thank you for giving me beautiful memories, for standing
+      beside me through our hardest moments, and for helping
+      me find hope again.
+    </p>
+
+    <p>
+      Thank you for making me realise how beautiful the world is.
+      Thank you for being there when I needed someone the most.
+      Your love helped me hold on to life.
+    </p>
+
+    <p>
+      We have overcome too many difficult moments to put into words.
+      But through all of them, we kept finding our way back
+      to each other.
+    </p>
+
+    <p>
+      I promise to stand beside you, take care of you, respect you,
+      and keep choosing you, even on the difficult days.
+    </p>
+
+    <p>
+      I 
